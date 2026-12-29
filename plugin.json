@@ -1,0 +1,57 @@
+{
+    "apiVersion": 1,
+    "author": "Palash",
+    "entry": {
+        "file": "main.py",
+        "type": "python"
+    },
+    "fileExport": true,
+    "help": "Back up your saved words to a folder on this computer, and export or import a backup file. Only the latest few backups are kept.",
+    "homepage": "https://github.com/profile-palash/langplayer-plugin-backup-local",
+    "hosts": [],
+    "id": "org.langplayer.backup.local",
+    "name": "Local backup",
+    "permissions": [],
+    "settings": [
+        {
+            "default": "",
+            "help": "Where backups are kept on this computer. Leave empty to use ~/LangPlayer Backups.",
+            "key": "folder",
+            "label": "Backup folder",
+            "placeholder": "~/LangPlayer Backups",
+            "type": "text"
+        },
+        {
+            "default": "5",
+            "help": "After a new backup, older local backups beyond this number are deleted.",
+            "key": "keep",
+            "label": "Keep latest",
+            "options": [
+                {
+                    "label": "1",
+                    "value": "1"
+                },
+                {
+                    "label": "3",
+                    "value": "3"
+                },
+                {
+                    "label": "5",
+                    "value": "5"
+                },
+                {
+                    "label": "10",
+                    "value": "10"
+                },
+                {
+                    "label": "20",
+                    "value": "20"
+                }
+            ],
+            "type": "choice"
+        }
+    ],
+    "type": "backup",
+    "updateUrl": "https://raw.githubusercontent.com/profile-palash/langplayer-plugin-backup-local/main/latest.json",
+    "version": "1.0.0"
+}
