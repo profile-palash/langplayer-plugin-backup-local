@@ -1,6 +1,6 @@
 # Changelog
 
-## 1.0.0 (prepared, not yet released)
+## 1.0.0 - 2026-12-30
 
 - First release: Local backup add-on for LangPlayer (plugin type
   `backup`). Stores LangPlayer backup archives in a folder on this
