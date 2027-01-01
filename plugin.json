@@ -1,57 +1,83 @@
 {
-    "apiVersion": 1,
-    "author": "Palash",
-    "entry": {
-        "file": "main.py",
-        "type": "python"
+  "aliases": [],
+  "apiVersion": 1,
+  "authCapability": {
+    "type": "none",
+    "userKey": false
+  },
+  "author": "Palash",
+  "capabilities": [
+    "backup",
+    "restore",
+    "file-export",
+    "file-import",
+    "offline"
+  ],
+  "category": "Backup",
+  "entry": {
+    "file": "main.py",
+    "type": "python"
+  },
+  "fileExport": true,
+  "help": "Back up your saved words to a folder on this computer, and export or import a backup file. Only the latest few backups are kept.",
+  "homepage": "https://github.com/profile-palash/langplayer-plugin-backup-local",
+  "hosts": [],
+  "id": "org.langplayer.backup.local",
+  "languages": [],
+  "manifestVersion": 2,
+  "name": "Local backup",
+  "permissions": [],
+  "replaces": [],
+  "settings": [
+    {
+      "default": "",
+      "filePicker": "folder",
+      "help": "Where backups are kept on this computer. Leave empty to use ~/LangPlayer Backups.",
+      "key": "folder",
+      "label": "Backup folder",
+      "placeholder": "~/LangPlayer Backups",
+      "type": "text",
+      "valueType": "folder"
     },
-    "fileExport": true,
-    "help": "Back up your saved words to a folder on this computer, and export or import a backup file. Only the latest few backups are kept.",
-    "homepage": "https://github.com/profile-palash/langplayer-plugin-backup-local",
-    "hosts": [],
-    "id": "org.langplayer.backup.local",
-    "name": "Local backup",
-    "permissions": [],
-    "settings": [
+    {
+      "default": "5",
+      "help": "After a new backup, older local backups beyond this number are deleted.",
+      "key": "keep",
+      "label": "Keep latest",
+      "options": [
         {
-            "default": "",
-            "help": "Where backups are kept on this computer. Leave empty to use ~/LangPlayer Backups.",
-            "key": "folder",
-            "label": "Backup folder",
-            "placeholder": "~/LangPlayer Backups",
-            "type": "text"
+          "label": "1",
+          "value": "1"
         },
         {
-            "default": "5",
-            "help": "After a new backup, older local backups beyond this number are deleted.",
-            "key": "keep",
-            "label": "Keep latest",
-            "options": [
-                {
-                    "label": "1",
-                    "value": "1"
-                },
-                {
-                    "label": "3",
-                    "value": "3"
-                },
-                {
-                    "label": "5",
-                    "value": "5"
-                },
-                {
-                    "label": "10",
-                    "value": "10"
-                },
-                {
-                    "label": "20",
-                    "value": "20"
-                }
-            ],
-            "type": "choice"
+          "label": "3",
+          "value": "3"
+        },
+        {
+          "label": "5",
+          "value": "5"
+        },
+        {
+          "label": "10",
+          "value": "10"
+        },
+        {
+          "label": "20",
+          "value": "20"
         }
-    ],
-    "type": "backup",
-    "updateUrl": "https://raw.githubusercontent.com/profile-palash/langplayer-plugin-backup-local/main/latest.json",
-    "version": "1.0.0"
+      ],
+      "type": "choice",
+      "validation": {
+        "max": 20,
+        "min": 1,
+        "step": 1
+      },
+      "valueType": "number"
+    }
+  ],
+  "settingsSchemaVersion": 2,
+  "setup": true,
+  "type": "backup",
+  "updateUrl": "https://raw.githubusercontent.com/profile-palash/langplayer-plugin-backup-local/main/latest.json",
+  "version": "1.0.1"
 }
