@@ -19,7 +19,7 @@
     "type": "python"
   },
   "fileExport": true,
-  "help": "Back up your saved words to a folder on this computer, and export or import a backup file. Only the latest few backups are kept.",
+  "help": "Back up your saved words to a folder on this computer, and save or load a backup file. Only the latest few backups are kept.",
   "homepage": "https://github.com/profile-palash/langplayer-plugin-backup-local",
   "hosts": [],
   "id": "org.langplayer.backup.local",
